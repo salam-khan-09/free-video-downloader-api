@@ -9,7 +9,7 @@
   <script src="./config.js"></script>
   <script>
     (function () {
-      var cfg = window.__SITE_CONFIG__ || {};
+      var cfg = window.__SITE_CONFIG__ || {}
       var params = new URLSearchParams(window.location.search);
       var customName = (params.get('web-name') || params.get('name') || cfg.webName || '').trim();
       if (customName) document.title = customName;
